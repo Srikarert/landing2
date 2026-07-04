@@ -1,0 +1,117 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+@import "tailwindcss";
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Inter', sans-serif;
+    background-color: #fcfcf9; /* Brand light cream */
+    color: #111827; /* Charcoal */
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Poppins', sans-serif;
+  }
+}
+
+/* Glassmorphism utilities */
+.glass-light {
+  background: rgba(252, 252, 249, 0.75);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  box-shadow: 0 10px 30px -10px rgba(6, 78, 59, 0.04);
+}
+
+.glass-emerald {
+  background: rgba(6, 78, 59, 0.08);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(6, 78, 59, 0.1);
+}
+
+.glass-dark {
+  background: rgba(17, 24, 39, 0.8);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* Gradient text and background classes */
+.text-gold {
+  color: #d4af37;
+}
+
+.text-gradient-gold {
+  background: linear-gradient(135deg, #c5a880 0%, #d4af37 50%, #f1db50 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.text-gradient-emerald {
+  background: linear-gradient(135deg, #064e3b 0%, #15803d 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.bg-gradient-luxury {
+  background: linear-gradient(135deg, #fcfcf9 0%, #faf8f2 100%);
+}
+
+.bg-gradient-emerald-gold {
+  background: linear-gradient(135deg, #064e3b 0%, #09372a 100%);
+}
+
+.border-gradient-gold {
+  border-image: linear-gradient(135deg, #c5a880, #d4af37) 1;
+}
+
+/* Custom transitions and scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #fcfcf9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #064e3b;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #d4af37;
+}
+
+/* Pinterest style masonry */
+.masonry-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  grid-gap: 1.5rem;
+  grid-auto-flow: dense;
+}
+
+@media (min-width: 768px) {
+  .masonry-item-double {
+    grid-row: span 2;
+    grid-column: span 1;
+  }
+}
+
+/* Smooth Swiper styling overrides */
+.swiper-button-next, .swiper-button-prev {
+  color: #064e3b !important;
+}
+
+.swiper-pagination-bullet-active {
+  background: #064e3b !important;
+}
